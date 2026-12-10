@@ -428,9 +428,11 @@ checkoutForm.addEventListener("submit", (event) => {
   //          and return early. This catches empty required fields and a
   //          malformed email automatically, since the inputs already have
   //          type="email" and required attributes in index.html.
-  if (!checkoutForm.Form.checkValidity()) {
+  if (!checkoutForm.checkValidity()) {
     checkoutMessage.textContent = 
     "Complete with valid information.";
+
+    checkoutMessage.className = "checkout-message checkout-error";
     return;
   }
 
