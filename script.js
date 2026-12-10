@@ -447,7 +447,7 @@ checkoutForm.addEventListener("submit", (event) => {
   checkoutMessage.textContent = 
   `Thanks! Your order of ${count} item(s) totalling $${total.toFixed(2)} has been placed.`
 
-  checkoutMessage.className = "checkout-message checkout-success"
+  checkoutMessage.className = "checkout-message checkout-success";
 
   // TODO 6d: Empty the cart (cart.items = []), call cart.render(), and
   //          reset the form (checkoutForm.reset()) so it's ready for a
